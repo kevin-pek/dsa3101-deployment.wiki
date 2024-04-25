@@ -1,8 +1,8 @@
 ## Contents
-1. [<a id="one"></a>](Demand Forecasting Model)
-2. Schedule Optimization
-3. Unit Testing
-4. Containerization
+1. [Demand Forecasting Model](one)
+2. [Schedule Optimization](two)
+3. [Unit Testing](three)
+4. [Containerization](four)
 
 ##<a id="one"></a>Demand Forecasting Model
 We use Autoregressive Integrated Moving Average (ARIMA) for our demand forecasting model. 
