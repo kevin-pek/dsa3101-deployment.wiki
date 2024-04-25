@@ -1,5 +1,11 @@
 List of common technical issues/questions and their fix/answers.
 
+## Frontend Docker Container not updating when changes are made
+
+During the build process for the Docker image, the React app is bundled into a single file for distribution. The HTML, CSS and JS that is created from the build process is then served to the user through the express server found within the `server` directory of the frontend repo. This means that if running the frontend app using Docker, any changes made to the code will not be reflected in the app running in the Docker container.
+
+For developing and testing frontend code changes actively, please use the frontend development server using `npm run dev` instead.
+
 ## What are Git Submodules?
 
 Submodules allow you to keep a Git repository as a subdirectory of another Git repository. This is an ideal tool to use when you have a project composed of multiple repositories that you want to combine into a single project, such as using libraries or other dependencies that are developed and maintained separately. This allows us to introduce more services and dependencies into our project in a more scalable approach.
