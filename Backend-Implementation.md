@@ -1,6 +1,7 @@
 ## Contents
 1. Demand Forecasting Model
-2. Schedule Optimization 
+2. Schedule Optimization
+3. Unit Testing
 
 ## Demand Forecasting Model
 We use Autoregressive Integrated Moving Average (ARIMA) for our demand forecasting model. 
@@ -14,3 +15,7 @@ We model the problem after Integer Linear Programming (ILP). Following this, we 
 The choice of an ILP approach for staff optimization was made due to its ability to handle complex constraints and preferences effectively. Unlike simpler methods such as heuristics or greedy algorithms, which may overlook nuanced scheduling requirements, ILP allows for precise modeling of constraints like maximum working hours, skill requirements, and shift preferences. This granularity ensures that the generated schedules not only meet operational needs but also consider individual employee preferences and legal constraints, leading to fairer and more efficient staffing solutions. Additionally, ILP's optimization capabilities enable it to find near-optimal solutions within reasonable time frames, making it suitable for real-time scheduling applications where accuracy and timeliness are crucial.
 
 Given that the problem is a relatively straightforward integer linear programming (ILP) one, the CBC (Coin-or Branch and Cut) solver emerges as an optimal choice. Its efficiency in handling large-scale ILP problems, open-source nature allowing for community contributions and customizations, flexibility in problem formulation and solution strategies, seamless integration with modeling languages like PuLP and Pyomo, and proven reliability across various domains make CBC a preferred solver. These attributes collectively ensure that the ILP model is efficiently solved, providing optimal or near-optimal solutions within reasonable computational timeframes, which is crucial for addressing staffing optimization challenges effectively.
+
+
+## Unit Testing
+We conducted a series of unit tests using the pytest framework to evaluate various functionalities of an employee scheduling and demand forecasting system. The tests include creating a test client fixture for HTTP requests, testing endpoints for retrieving, updating, and deleting employee data, testing wage retrieval functionality, storing demand forecast data, and retrieving past demand data. Additionally, the tests assert the expected HTTP status codes and response messages, verify the structure and content of returned data from API endpoints, and perform data manipulation checks such as formatting dates and clearing stored data after testing.
