@@ -50,3 +50,25 @@ git push
 ```
 
 This will push the changes to the repository, ensuring that everyone will now work with the updated version of the frontend repo.
+
+
+## How do I access the database?
+
+The port bindings for MySQL are 3307:3306, 3307 being our local machine's port and 3306 being the docker host's port. 
+To access the database:
+1. Through local port: 
+```sh
+mysql --host=127.0.0.1 --port=3307 -u<user> -p<password>
+```
+2. Through MySQL container: 
+```sh
+docker exec -it mysql-db bash 
+mysql -u<user> -p<password>
+```
+Once entered, switch to `MFLG` database.
+```sh
+USE MFLG;
+```
+
+You are now in the Database.
+
