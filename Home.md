@@ -1,2 +1,0 @@
-# Manpower Optimisation for MFLG
-
