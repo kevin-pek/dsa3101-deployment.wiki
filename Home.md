@@ -12,7 +12,7 @@ View our Product Video [here](https://youtu.be/HG4CZ-N9Vo8) for more information
 ## <a id="second"></a>What is Shiftly for?
 1. **Optimizing Staff Schedules:** Shiftly minimizes weekly staffing costs by creating data-driven schedules that match predicted demand with the right personnel.
 2. **Predictive Staffing:** Empowering proactive decision-making, Shiftly forecasts future walk-in traffic, allowing managers to adjust schedules in advance.
-3. **Business Insights at Your Fingertips: **Shiftly provides real-time access to key business metrics, enabling managers to monitor performance and make informed decisions.
+3. **Business Insights at Your Fingertips:** Shiftly provides real-time access to key business metrics, enabling managers to monitor performance and make informed decisions.
 4. **Intuitive User Interface:** Designed with user-friendliness in mind, Shiftly boasts a simple interface that even non-technical managers can easily navigate.
 5. **Seamless Integration:** Built to complement existing rostering workflows, Shiftly facilitates a smooth migration process, minimizing disruption.
 
