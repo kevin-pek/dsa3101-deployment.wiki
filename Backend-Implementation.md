@@ -1,0 +1,6 @@
+## Contents
+1. Demand Forecasting Model
+2. Schedule Optimization 
+
+## Schedule Optimization
+We model the problem after Integer Linear Programming (ILP). Following this, we use Python library PuLP and COIN-OR Branch-and-Cut (CBC) solver to solve the problem for an optimal solution. The choice of an ILP approach for staff optimization was made due to its ability to handle complex constraints and preferences effectively. Unlike simpler methods such as heuristics or greedy algorithms, which may overlook nuanced scheduling requirements, ILP allows for precise modeling of constraints like maximum working hours, skill requirements, and shift preferences. This granularity ensures that the generated schedules not only meet operational needs but also consider individual employee preferences and legal constraints, leading to fairer and more efficient staffing solutions. Additionally, ILP's optimization capabilities enable it to find near-optimal solutions within reasonable time frames, making it suitable for real-time scheduling applications where accuracy and timeliness are crucial.
