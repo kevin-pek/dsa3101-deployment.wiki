@@ -1,8 +1,28 @@
-# Help Section
+List of common technical issues/questions and their fix/answers.
 
-List of common technical issues/questions and how to fix them.
+## What are Git Submodules?
 
-## What are Submodules?
+Submodules allow you to keep a Git repository as a subdirectory of another Git repository. This is an ideal tool to use when you have a project composed of multiple repositories that you want to combine into a single project, such as using libraries or other dependencies that are developed and maintained separately. This allows us to introduce more services and dependencies into our project in a more scalable approach.
+
+Submodules maintain their own identity – this repository only tracks a specific commit from the submodule’s repository. This means that the submodule's code isn’t directly included in the main project's repository, only a pointer to a specific commit in the submodule’s repository. This also helps to ensure that everyone working on the project is aligned with the same version of each submodule.
 
 ## How do I update the submodules in this repo?
 
+Since git submodules are tagged to a specific commit, a push to a submodule's repo will not automatically update the version being used here. Should we wish to update the commit hash being used for a submodule, we need to use `git checkout` to the specific branch/hash that we want to update to.
+
+As an example, let's say there is a new stable version of the frontend repo, and I wish to update the submodule to this latest version. I can do the following sequence of steps to update its version in this repository.
+
+```sh
+cd frontend
+git checkout desired-branch-or-commit
+```
+
+To commit this change to the repository, I will run:
+
+```sh
+git add frontend
+git commit -m 'Update frontend to latest version'
+git push
+```
+
+This will push the changes to the repository, ensuring that everyone will now work with the updated version of the frontend repo.
