@@ -12,6 +12,23 @@ Submodules allow you to keep a Git repository as a subdirectory of another Git r
 
 Submodules maintain their own identity – this repository only tracks a specific commit from the submodule’s repository. This means that the submodule's code isn’t directly included in the main project's repository, only a pointer to a specific commit in the submodule’s repository. This also helps to ensure that everyone working on the project is aligned with the same version of each submodule.
 
+## Clone of URL into submodule path failed
+
+This is likely a result of the URL being specified for the given submodule. In the `.gitmodules` file the url specified for the submodules are ssh urls, in accordance with security best practices. If you wish to change the URL to a http url, simply replace the given URL in the file.
+
+```plaintext
+[submodule "frontend"]
+	path = frontend
+	url = NEW_URL_HERE
+```
+
+To update the submodule with the new URL, run:
+
+```sh
+git submodule sync
+git submodule update --init --recursive
+```
+
 ## How do I update the submodules in this repo?
 
 Since git submodules are tagged to a specific commit, a push to a submodule's repo will not automatically update the version being used here. Should we wish to update the commit hash being used for a submodule, we need to use `git checkout` to the specific branch/hash that we want to update to.
@@ -21,9 +38,10 @@ As an example, let's say there is a new stable version of the frontend repo, and
 ```sh
 cd frontend
 git checkout desired-branch-or-commit
+# OR git pull/push and make local changes here
 ```
 
-To commit this change to the repository, I will run:
+To commit this change to the repository, run:
 
 ```sh
 git add frontend
