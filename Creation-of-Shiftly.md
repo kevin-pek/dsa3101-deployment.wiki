@@ -1,4 +1,3 @@
-## Creation of Shiftly
 During the early days of Shiftly, the Frontend Team and Backend Team communicated on the envisioned product we want to create and each worked on the separate areas. Towards the later phases, with more concrete prototypes, did both teams come together to form Shiftly.
 
 | Frontend Tasks                                        | Backend Tasks                                  | Week Due |
