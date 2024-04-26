@@ -31,7 +31,7 @@ We use the [SWR](https://swr.vercel.app/) library to provide an easy way to cach
 
 ### useMemo and useCallback
 
-In the context of our dashboard, where the data being displayed is derived from the raw data we fetched from the database, and we expect the user interaction to consist of changing the views between monthly and daily, and viewing the expenditure chart by role/employment type, we use the `useMemo` hook to cache the derived values. This allows us to only recompute the values when necessary, which is when the user has changed the view of the dashboard.
+In the context of our dashboard, where the data being displayed is derived from the raw data we fetched from the database, and we expect the user interaction to consist of changing the views between monthly and daily, and viewing the expenditure chart by role/employment type, we use the `useMemo` and `useCallback` hooks to cache the derived values/functions and only run them when dependencies change. This allows us to only recompute the values when necessary, which is when the user has changed the view of the dashboard.
 
 ## Containerisation
 
