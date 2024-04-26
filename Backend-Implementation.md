@@ -1,8 +1,9 @@
 ## Contents
 1. [Demand Forecasting Model](one)
 2. [Schedule Optimization](two)
-3. [Unit Testing](three)
-4. [Containerization](four)
+3. [Database](three)
+4. [Unit Testing](four)
+5. [Containerization](five)
 
 ## <a id="one"></a> Demand Forecasting Model
 We use Autoregressive Integrated Moving Average (ARIMA) for our demand forecasting model. 
@@ -35,12 +36,24 @@ Medium possess tons of great ideas and we have referenced some writings in helpi
 3. [Modeling and optimization of a weekly workforce with Python and Pyomo by Christian Carballo Lozano](https://towardsdatascience.com/modeling-and-optimization-of-a-weekly-workforce-with-python-and-pyomo-29484ba065bb): Drawn 
 inspiration from this piece of writing during initial stages of framing the problem. We have exploring implementing Pyomo, however eventually decided to switch to PuLP it better fits our use case with its lightweight functionalities and built-in dependencies
 
-## <a id="three"></a> Unit Testing
+## <a id="three"></a> Database
+We opted for MySQL due to our structured data and clear table relationships, facilitating efficient data management. MySQL's reliability and scalability make it suitable for our application.
+
+Alternatives:
+PostgreSQL: Offers similar features to MySQL but with additional functionalities like JSONB support.
+SQLite: Suitable for smaller projects due to its lightweight nature and file-based database structure.
+MongoDB: Ideal for unstructured or semi-structured data with its document-oriented database design.
+
+Database User Interface:
+User Interfaces can be set up as an additional service by including it in `docker-compose.yml`
+Some examples: Adminer, phpMyAdmin, DBeaver
+
+## <a id="Four"></a> Unit Testing
 Pytest is a powerful and versatile Python testing framework. It simplifies the process of writing and running tests, helping ensure your code functions correctly.
 
 With pytest, we conducted a series of unit tests to evaluate various functionalities of an employee scheduling and demand forecasting system. The tests include creating a test client fixture for HTTP requests, testing endpoints for retrieving, updating, and deleting employee data, testing wage retrieval functionality, storing demand forecast data, and retrieving past demand data. Additionally, the tests assert the expected HTTP status codes and response messages, verify the structure and content of returned data from API endpoints, and perform data manipulation checks such as formatting dates and clearing stored data after testing.
 
-## <a id="Four"></a> Containerization
+## <a id="Five"></a> Containerization
 1. flask-app:
 * Built from the source code in the `src` directory using a `Dockerfile`.
 * Linked to the mysql-db service for database operations.
