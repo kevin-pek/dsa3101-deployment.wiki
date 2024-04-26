@@ -2,17 +2,19 @@ This will be implementation specific information for our frontend application th
 
 ## Contents
 
-1. [General](#general)
+1. [Considerations](#considerations)
 2. [Data Fetching and Optimisations](#data-fetching-and-optimisations)
 3. [Containerisation](#containerisation)
 
-## General
+## Considerations
 
 During the planning process of our application, we spent time looking into various libraries and solutions that could simplify the development process of our various features. Some libraries we considered were [Streamlit](https://streamlit.io/), [Dash](https://dash.plotly.com/), [Tableau](https://www.tableau.com/), and [Power BI](https://www.microsoft.com/en-us/power-platform/products/power-bi/). In particular, research was done on existing components that could be used for our schedule planner design and tables that could be used to display and edit employee and event information.
 
 For example, we considered using [Streamlit Calendar](https://github.com/im-perativa/streamlit-calendar) and [Dash Calendar](https://github.com/pip-install-python/dash-full-calendar) to implement the schedule planner. However we found the generic calendar display lacking when it came to editing and displaying schedule information for multiple employees, and allowing the user to export the week's schedule in an easy to share format. The wireframe design for the schedule planner required custom implementation to support the various operations we planned for in the planner.
 
 Our final decision was to use ReactJS alongside [Mantine UI](https://mantine.dev/) as it provides many well-designed components that could also be customised to fit the brand colours of MFLG. It also contained charts that we could use to speed up the development of our dashboard, as well as implement a mobile-friendly design for our application. We also used the [Mantine React Table](https://www.mantine-react-table.com/) library to speed up the development process for the tables needed for the CRUD operations on employees and events.
+
+We also used [TypeScript](https://www.typescriptlang.org/) in our codebase as it allows us to define the data used in our application as types, allowing common bugs and typos to be caught early in the development process. The introduction of typescript becomes more important as the scale and complexity of the application increases.
 
 ## Data Fetching Optimisations
 
