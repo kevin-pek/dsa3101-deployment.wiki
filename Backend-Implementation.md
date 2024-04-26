@@ -7,9 +7,19 @@
 ## <a id="one"></a> Demand Forecasting Model
 We use Autoregressive Integrated Moving Average (ARIMA) for our demand forecasting model. 
 
-Compared to other models that could have been used for demand forecasting, ARIMA stands out for its effectiveness with stationary data and its ability to capture trends and patterns over time. Other potential models, such as exponential smoothing or machine learning algorithms like neural networks, may also be considered. Exponential smoothing is known for its simplicity and ease of implementation but may struggle with capturing complex patterns present in demand data. On the other hand, machine learning algorithms like neural networks can handle nonlinear relationships and intricate patterns, but they often require large amounts of training data and complex hyperparameter tuning.
+**ARIMA Model:**
+ARIMA is favored for its effectiveness with stationary data and its capability to capture trends and patterns over time. It is particularly suitable when the data does not exhibit significant seasonal variations. With 3 components, autoregression, differencing and moving average, ARIMA is able to model a wide range of time series data effectively.
+
+**Other Potential Models:**
+1. **Exponential Smoothing**:
+Exponential smoothing techniques, such as Single Exponential Smoothing (SES) or Double Exponential Smoothing (DES), are widely used for their simplicity and ease of implementation. However, they may struggle with capturing complex patterns present in demand data, especially when the data exhibits non-linear behavior or sudden changes.For example, SES assigns exponentially decreasing weights to past observations, making recent data more influential in the forecast, which might not be the case for this project. DES extends SES by incorporating a trend component, which can be useful for capturing gradual changes in demand over time.
+
+2. **Machine Learning Algorithms**:
+Neural networks, Support Vector Machines (SVM), and Random Forests are examples of machine learning models used for demand forecasting. However, they often require large amounts of training data and complex hyperparameter tuning. For example, Neural networks, such as Long Short-Term Memory (LSTM) networks, can learn complex temporal dependencies in demand data. SVMs, on the other hand, are effective in capturing nonlinear relationships and can handle high-dimensional data with ease.
+
 
 The choice of ARIMA was made considering Singapore's consistent monthly tourism numbers, which suggest a lack of significant seasonal patterns in demand. However, it's essential to note that ARIMA is not without limitations. It assumes linear relationships and may struggle with highly volatile or irregular data. Therefore, ongoing evaluation and refinement of the ARIMA model are necessary, including the use of metrics like Root Mean Squared Error (RMSE) or Mean Absolute Error (MAE) for performance assessment.
+
 ## <a id="two"></a> Schedule Optimization
 We model the problem after Integer Linear Programming (ILP). Following this, we use Python library PuLP and COIN-OR Branch-and-Cut (CBC) solver to solve the problem for an optimal solution. 
 
@@ -25,3 +35,16 @@ With pytest, we conducted a series of unit tests to evaluate various functionali
 
 ## <a id="Four"></a> Containerization
 Docker Compose configuration defines two services: `flask-app` for the backend Flask application and `mysql-db` for MySQL database. The "flask-app" service is built from the source code in the "src" directory using a `Dockerfile`. It is linked to the `mysql-db` service for database operations. Port 5001 on the host machine is mapped to port 5000 inside the Flask app container for accessing the application. Source code and data directories are mounted as volumes inside the containers to ensure code persistence and access to data files. The `mysql-db` service uses MySQL version 8.0, sets the root password, and mounts custom configuration files and data directories for MySQL operations. Additionally, it enables local infile for file import functionality. The volumes section defines a volume named `mysql-data` for persisting MySQL data.
+
+
+1. flask-app:
+* Built from the source code in the "src" directory using a Dockerfile.
+* Linked to the mysql-db service for database operations.
+* Port 5001 on the host machine is mapped to port 5000 inside the Flask app container for accessing the application.
+* Source code and data directories are mounted as volumes inside the container to ensure code persistence and access to data files.
+2. mysql-db:
+* Utilizes MySQL version 8.0.
+* Sets the root password.
+* Mounts custom configuration files and data directories for MySQL operations.
+* Enables local infile for file import functionality.
+* Defines a volume named mysql-data for persisting MySQL data.
