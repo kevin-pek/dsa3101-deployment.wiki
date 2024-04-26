@@ -30,8 +30,9 @@ Given that the problem is a relatively straightforward integer linear programmin
 This [article](https://www.mckinsey.com/capabilities/operations/our-insights/smart-scheduling-how-to-solve-workforce-planning-challenges-with-ai) written by McKinsey sheds some light on the importance of effective scheduling for workforce. 
 
 Medium possess tons of great ideas and we have referenced some writings in helping in this algorithm creation. Some articles include
-1. [Mixed Integer Linear Programming by Gaza](https://medium.com/@gazalashaikh999/mixed-integer-programming-cfe0c196e875)
-2 
+1. [Mixed Integer Linear Programming by Gaza](https://medium.com/@gazalashaikh999/mixed-integer-programming-cfe0c196e875) Gives a demonstration of how PuLP is being used
+2. [Staff Scheduling with Python by Khuyen Tran](https://towardsdatascience.com/how-to-solve-a-staff-scheduling-problem-with-python-63ae50435ba4) Referenced Article to minimize overall staffing numbers
+3. [Modeling and optimization of a weekly workforce with Python and Pyomo by Christian Carballo Lozano](https://towardsdatascience.com/modeling-and-optimization-of-a-weekly-workforce-with-python-and-pyomo-29484ba065bb) Reference this piece of writing during initial stages of framing the problem, however recoded the algorithm into PuLP as the library is more suitable for our use case.
 
 ## <a id="three"></a> Unit Testing
 Pytest is a powerful and versatile Python testing framework. It simplifies the process of writing and running tests, helping ensure your code functions correctly.
