@@ -3,7 +3,7 @@ Information about our frontend application that was built in React and MantineUI
 ## Contents
 
 1. [Considerations](#considerations)
-2. [Data Fetching and Optimisations](#data-fetching-and-optimisations)
+2. [Data Fetching and Optimisations](#data-fetching-optimisations)
 3. [Containerisation](#containerisation)
 
 ## Considerations
