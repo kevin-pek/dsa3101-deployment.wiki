@@ -31,6 +31,10 @@ In light of these considerations, we use a few optimisations to keep our app per
 
 We use the [SWR](https://swr.vercel.app/) library to provide an easy way to cache the data fetched from the backend, so that we only need to fetch data once from the backend, and reuse this data across different pages. We then only have to refetch the data programmatically whenever we make changes to the data eg. editing/adding/deleting employees or events.
 
+### Notifications and Retrying on Error
+
+The data fetching requests sent to the backend will retry with exponential backoff should an error be thrown. Error messages will also be shown using notifications on the frontend so the user will be aware if there are any issues fetching the data, or if the request is successful.
+
 ### useMemo and useCallback
 
 In the context of our dashboard, where the data being displayed is derived from the raw data we fetched from the database, and we expect the user interaction to consist of changing the views between monthly and daily, and viewing the expenditure chart by role/employment type, we use the `useMemo` and `useCallback` hooks to cache the derived values/functions and only run them when dependencies change. This allows us to only recompute the values when necessary, which is when the user has changed the view of the dashboard.
