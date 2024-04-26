@@ -7,7 +7,7 @@
 ## <a id="first"></a> What is Shiftly?
 Effective staff scheduling is a critical but often time-consuming aspect of modern business operations. Traditional manual scheduling methods can be susceptible to errors and inconsistencies, leading to inefficient resource allocation and potential employee dissatisfaction.  Shiftly addresses these challenges by offering a user-friendly web application specifically designed for managers. 
 
-[![Application Demo](http://img.youtube.com/vi/HG4CZ-N9Vo8.jpg)](http://www.youtube.com/watch?v=HG4CZ-N9Vo8)<br>
+[![Product Video](http://img.youtube.com/vi/HG4CZ-N9Vo8.jpg)](http://www.youtube.com/watch?v=HG4CZ-N9Vo8)<br>
 View our Product Video for more information regarding this project.
 
 ## <a id="second"></a>What is Shiftly for?
