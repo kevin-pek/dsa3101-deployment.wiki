@@ -27,8 +27,11 @@ The choice of an ILP approach for staff optimization was made due to its ability
 
 Given that the problem is a relatively straightforward integer linear programming (ILP) one, the CBC (Coin-or Branch and Cut) solver emerges as an optimal choice. Its efficiency in handling large-scale ILP problems, open-source nature allowing for community contributions and customizations, flexibility in problem formulation and solution strategies, seamless integration with modeling languages like PuLP and Pyomo, and proven reliability across various domains make CBC a preferred solver. These attributes collectively ensure that the ILP model is efficiently solved, providing optimal or near-optimal solutions within reasonable computational timeframes, which is crucial for addressing staffing optimization challenges effectively.
 
+This [article](https://www.mckinsey.com/capabilities/operations/our-insights/smart-scheduling-how-to-solve-workforce-planning-challenges-with-ai) written by McKinsey sheds some light on the importance of effective scheduling for workforce. 
+
 Medium possess tons of great ideas and we have referenced some writings in helping in this algorithm creation. Some articles include
 1. [Mixed Integer Linear Programming by Gaza](https://medium.com/@gazalashaikh999/mixed-integer-programming-cfe0c196e875)
+2 
 
 ## <a id="three"></a> Unit Testing
 Pytest is a powerful and versatile Python testing framework. It simplifies the process of writing and running tests, helping ensure your code functions correctly.
