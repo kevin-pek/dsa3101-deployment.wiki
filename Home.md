@@ -3,6 +3,9 @@
 1. [What is Shiftly](#first)
 2. [What is Shiftly for?](#second)
 3. [What problem does Shiftly solve?](#third)
+4. [What are the key Data that Shiftly displays and how is it displayed?](#fourth)
+5. [Demand Forecast Algorithms that Shiftly use and what are other available options](#fifth)
+6. [Schedule Generating Algorithm that shiftly use and what are other available options](#sixth)
 
 ## <a id="first"></a> What is Shiftly?
 Effective staff scheduling is a critical but often time-consuming aspect of modern business operations. Traditional manual scheduling methods can be susceptible to errors and inconsistencies, leading to inefficient resource allocation and potential employee dissatisfaction.  Shiftly addresses these challenges by offering a user-friendly web application specifically designed for managers. 
