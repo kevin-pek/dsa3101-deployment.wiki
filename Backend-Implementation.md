@@ -34,11 +34,8 @@ Pytest is a powerful and versatile Python testing framework. It simplifies the p
 With pytest, we conducted a series of unit tests to evaluate various functionalities of an employee scheduling and demand forecasting system. The tests include creating a test client fixture for HTTP requests, testing endpoints for retrieving, updating, and deleting employee data, testing wage retrieval functionality, storing demand forecast data, and retrieving past demand data. Additionally, the tests assert the expected HTTP status codes and response messages, verify the structure and content of returned data from API endpoints, and perform data manipulation checks such as formatting dates and clearing stored data after testing.
 
 ## <a id="Four"></a> Containerization
-Docker Compose configuration defines two services: `flask-app` for the backend Flask application and `mysql-db` for MySQL database. The "flask-app" service is built from the source code in the "src" directory using a `Dockerfile`. It is linked to the `mysql-db` service for database operations. Port 5001 on the host machine is mapped to port 5000 inside the Flask app container for accessing the application. Source code and data directories are mounted as volumes inside the containers to ensure code persistence and access to data files. The `mysql-db` service uses MySQL version 8.0, sets the root password, and mounts custom configuration files and data directories for MySQL operations. Additionally, it enables local infile for file import functionality. The volumes section defines a volume named `mysql-data` for persisting MySQL data.
-
-
 1. flask-app:
-* Built from the source code in the "src" directory using a Dockerfile.
+* Built from the source code in the `src` directory using a `Dockerfile`.
 * Linked to the mysql-db service for database operations.
 * Port 5001 on the host machine is mapped to port 5000 inside the Flask app container for accessing the application.
 * Source code and data directories are mounted as volumes inside the container to ensure code persistence and access to data files.
