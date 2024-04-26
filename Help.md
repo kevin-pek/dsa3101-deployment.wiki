@@ -41,7 +41,7 @@ git checkout desired-branch-or-commit
 # OR git pull/push and make local changes here
 ```
 
-To commit this change to the repository, run:
+To commit this change to the repository, go back to the root directory of this repo and run:
 
 ```sh
 git add frontend
