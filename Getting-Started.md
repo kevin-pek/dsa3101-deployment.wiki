@@ -1,7 +1,7 @@
 ## Getting Started with Shiftly
 
 ```
-$ git clone git@github.com:shecheeyee/dsa3101-manpower-optimization-ci-backend.git
+$ git clone git@github.com:kevin-pek/dsa3101-deployment.git
 $ docker-compose build --no-cache 
 $ docker-compose up
 ```
