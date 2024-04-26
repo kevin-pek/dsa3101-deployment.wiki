@@ -33,8 +33,7 @@ Medium possess tons of great ideas and we have referenced some writings in helpi
 1. [Mixed Integer Linear Programming by Gaza](https://medium.com/@gazalashaikh999/mixed-integer-programming-cfe0c196e875): Provides a good demonstration of how PuLP is being used
 2. [Staff Scheduling with Python by Khuyen Tran](https://towardsdatascience.com/how-to-solve-a-staff-scheduling-problem-with-python-63ae50435ba4): Referenced Article to minimize overall staffing numbers
 3. [Modeling and optimization of a weekly workforce with Python and Pyomo by Christian Carballo Lozano](https://towardsdatascience.com/modeling-and-optimization-of-a-weekly-workforce-with-python-and-pyomo-29484ba065bb): Drawn 
-inspiration from this piece of writing during initial stages of framing the problem, however recoded the algorithm into PuLP as the library is more suitable for our use case.
-4. 
+inspiration from this piece of writing during initial stages of framing the problem. We have exploring implementing Pyomo, however eventually decided to switch to PuLP it better fits our use case with its lightweight functionalities and built-in dependencies
 
 ## <a id="three"></a> Unit Testing
 Pytest is a powerful and versatile Python testing framework. It simplifies the process of writing and running tests, helping ensure your code functions correctly.
